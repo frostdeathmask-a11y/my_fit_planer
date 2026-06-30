@@ -1,0 +1,6 @@
+{
+  "name": "FitPlanner",
+  "description": "Современный планер фитнес-тренировок с базой упражнений, таймером, статистикой, стриками, интеграцией с Mi Band 9, виджетом и QR-кодами.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
